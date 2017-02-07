@@ -2,7 +2,9 @@
 
 These are based on the [Zotero Web API v3 specs](https://www.zotero.org/support/dev/web_api/v3/start)
 
-```BASE_URL=https://api.zotero.org```
+```
+$$BASE_URL=https://api.zotero.org
+```
 
 ## Authentication
 
