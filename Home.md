@@ -17,6 +17,7 @@ These are based on the [Zotero Web API v3 specs](https://www.zotero.org/support/
 ## Dependencies
 
 - [auth](http://www.rubydoc.info/gems/oauth/0.5.1) - for managing user keys
+- [faraday](http://www.rubydoc.info/gems/faraday/0.9.2) - HTTP client for web requests
 
 ## TODO:
 
