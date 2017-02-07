@@ -18,7 +18,7 @@ $$BASE_URL=https://api.zotero.org
 
 ## Dependencies
 
-- [auth](http://www.rubydoc.info/gems/oauth/0.5.1) - for managing user keys
+- [oauth](http://www.rubydoc.info/gems/oauth/0.5.1) - for managing user keys
 - [faraday](http://www.rubydoc.info/gems/faraday/0.9.2) - HTTP client for web requests
 
 ## TODO:
